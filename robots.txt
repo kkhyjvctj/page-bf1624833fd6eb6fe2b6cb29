@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-9ec920b687.fengchengmuju.com/sitemap.xml
